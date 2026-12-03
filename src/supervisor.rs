@@ -166,7 +166,7 @@ fn crew_tree() -> Supervisor<WORKERS, RESTART_HISTORY> {
 // One-time startup wiring, called from exactly one place (main.rs); grouping
 // these into a struct would add indirection without a second call site to
 // justify it.
-#[allow(clippy::too_many_arguments)]
+#[expect(clippy::too_many_arguments)]
 pub async fn run<P: QueuedProvider + 'static>(
     docking: DockingConfig,
     config: Config,

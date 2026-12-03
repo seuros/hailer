@@ -23,7 +23,7 @@ pub enum Decision {
 
 #[derive(Clone, Copy)]
 // Independent binary circuit inputs, not mutually exclusive lifecycle states.
-#[allow(clippy::struct_excessive_bools)]
+#[expect(clippy::struct_excessive_bools)]
 pub struct Snapshot {
     pub valid: bool,
     pub service_ready: bool,

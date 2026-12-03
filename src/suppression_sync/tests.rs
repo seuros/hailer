@@ -48,7 +48,7 @@ fn record(address: &str, reason: SuppressionReason) -> Suppression {
 }
 
 // Scripted steps intentionally have the same Result type for successes and failures.
-#[allow(clippy::unnecessary_wraps)]
+#[expect(clippy::unnecessary_wraps)]
 fn page(records: Vec<Suppression>, next: Option<&str>) -> Result<Page, ReadError> {
     Ok(Page { records, next_token: next.map(str::to_owned) })
 }
